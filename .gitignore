@@ -1,0 +1,14 @@
+.codex/
+.DS_Store
+
+# Swift Package Manager
+/.build/
+/macos/FastPromptMac/.build/
+
+# Rust legacy artifacts
+/target/
+
+# Packaging outputs
+/dist/*.app/
+/dist/*.dmg
+/dist/AppIcon.iconset/
