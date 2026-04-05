@@ -6,11 +6,11 @@
 
 ## 关键路径
 
-- 主实现：`/Users/gemini/文件/Github/04fast_prompt/macos/FastPromptMac`
-- 评审记录：`/Users/gemini/文件/Github/04fast_prompt/notes/reviews`
-- 实施记录：`/Users/gemini/文件/Github/04fast_prompt/notes/implementation`
-- 打包脚本：`/Users/gemini/文件/Github/04fast_prompt/scripts/package_fastpromptmac.sh`
-- 图标源文件：`/Users/gemini/文件/Github/04fast_prompt/dist/icon.png`
+- 主实现：`/Users/gemini/文件/Github/99Archive/2026-04-05FastPrompt/macos/FastPromptMac`
+- 评审记录：`/Users/gemini/文件/Github/99Archive/2026-04-05FastPrompt/notes/reviews`
+- 实施记录：`/Users/gemini/文件/Github/99Archive/2026-04-05FastPrompt/notes/implementation`
+- 打包脚本：`/Users/gemini/文件/Github/99Archive/2026-04-05FastPrompt/scripts/package_fastpromptmac.sh`
+- 图标源文件：`/Users/gemini/文件/Github/99Archive/2026-04-05FastPrompt/dist/icon.png`
 
 ## How To Run
 
